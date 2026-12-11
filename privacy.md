@@ -26,7 +26,7 @@ Marcelo Luengo makes Moi ("we", "us"). Moi is an app for running a small busines
 ## What Moi stores, and where
 
 - **Your records.** Clients, leads, deals, quotes, invoices, agreements, projects, expenses, documents and notes, and operations and payroll records such as positions, rosters, timesheets, pay runs, pay slips, leave, compliance records, and employees' tax, super and bank details. Moi stores them on your device. If you turn on iCloud sync, Apple also stores them in your private iCloud database under your Apple Account, so they appear on your other devices. We can't access that database. The sample workspace stays on your device.
-- **Sensitive details from onboarding.** Tax file numbers and bank account numbers that a new hire sends through an onboarding link are stored sealed with a key kept in your iCloud Keychain.
+- **Sensitive details from onboarding.** Tax file numbers that a new hire sends through an onboarding link are stored sealed with a key kept in your iCloud Keychain.
 - **Your sign-in.** If you sign in with Apple, Moi keeps your name, email and Apple's ID for you in your device's Keychain. It uses them to fill in your details during set-up and to show who is signed in. They aren't sent to us. If you choose to hide your email, Apple gives Moi a private relay address instead.
 - **Keys you add.** A Fair Work Commission subscription key, and the keys for any connector you set up, stay in this device's Keychain. They aren't stored in your records or in iCloud.
 - **Settings.** App preferences, such as the workspace you last opened, stay on your device.
