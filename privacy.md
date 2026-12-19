@@ -5,7 +5,7 @@ permalink: /privacy.html
 
 # Moi privacy policy
 
-Last updated 12 Dec 2026
+Last updated 19 Dec 2026
 
 Marcelo Luengo makes Moi ("we", "us"). Moi is an app for running a small business on iPhone, iPad and Mac: clients, quotes, projects, invoices, expenses, GST and BAS, reports, rosters, timesheets and payroll, with an assistant also called Moi. This policy explains how Moi handles information, including the details of the people a business keeps in Moi and of new hires who fill in an onboarding link.
 
@@ -26,7 +26,7 @@ Marcelo Luengo makes Moi ("we", "us"). Moi is an app for running a small busines
 ## What Moi stores, and where
 
 - **Your records.** Clients, leads, deals, quotes, invoices, agreements, projects, expenses, documents and notes, and operations and payroll records such as positions, rosters, timesheets, pay runs, pay slips, leave, compliance records, and employees' tax, super and bank details. Moi stores them on your device. If you turn on iCloud sync, Apple also stores them in your private iCloud database under your Apple Account, so they appear on your other devices. We can't access that database. The sample workspace stays on your device.
-- **Sensitive details from onboarding.** Tax file numbers that a new hire sends through an onboarding link are stored sealed with a key kept in your iCloud Keychain.
+- **Tax file numbers and bank accounts.** Tax file numbers on TFN declarations, and the bank account numbers saved on an employee's record (from onboarding, or a self-managed super fund's account), are stored sealed with a key kept in your iCloud Keychain. Moi opens an account number only to write a bank or super payment file.
 - **Your sign-in.** If you sign in with Apple, Moi keeps your name, email and Apple's ID for you in your device's Keychain. It uses them to fill in your details during set-up and to show who is signed in. They aren't sent to us. If you choose to hide your email, Apple gives Moi a private relay address instead.
 - **Keys you add.** A Fair Work Commission subscription key, and the keys for any connector you set up, stay in this device's Keychain. They aren't stored in your records or in iCloud.
 - **Settings.** App preferences, such as the workspace you last opened, stay on your device.
@@ -72,7 +72,7 @@ A business that uses Moi can send you a link to fill in your details before you 
 
 - **Encrypted on your device.** Each section is encrypted on your device before it's sent, so only that business's devices can open it. It passes through Moi's relay, which runs on Cloudflare. The relay can't read what it holds.
 - **Deleted from the relay.** Each section is deleted from the relay as soon as the business has saved it. If the business stops the link, everything is deleted at once. Anything not collected is deleted 30 days after the link's last day.
-- **Pre-filled details.** What the business already knows, such as your name, email, mobile, date of birth and address, is shown so you only fix what's wrong. These details are encrypted with a key that only the link carries, so anyone with the link can see them. Treat the link like a password and don't forward it.
+- **Pre-filled details.** Your name, email and mobile, if the business already has them, are shown so you only fix what's wrong. These details are encrypted with a key that only the link carries, so anyone with the link can see them. Treat the link like a password and don't forward it. Your date of birth and home address are never pre-filled: you type them yourself.
 - **Your connection.** Cloudflare handles the connection, as any website host does, so it processes your IP address to deliver the page. The relay doesn't record it.
 - **On iPhone.** The App Clip keeps the list of your links on your device only. iOS may remove an App Clip and its data when you haven't used it for a while.
 - **Your tax file number.** You don't have to give your TFN. If you don't, your employer may have to withhold tax at the highest rate.
